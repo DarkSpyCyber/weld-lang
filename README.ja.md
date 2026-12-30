@@ -1,6 +1,6 @@
 <p align="center">
-  <img src="assets/logo.webp" width="160" alt="Weld logo">
-  <img src="assets/bee.webp" width="160" alt="Weld bee mascot">
+  <img src="assets/logo.svg" width="160" alt="Weld logo">
+  <img src="assets/bee.svg" width="160" alt="Weld bee mascot">
 </p>
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)
@@ -37,7 +37,6 @@ struct のようなスロットの集合で、プログラムは書いた順に
 
 - [Manual](docs/MANUAL.md)
 - [標準ライブラリリファレンス](docs/stdlib.html)
-- 参考拡張は [`ext/`](ext/) にあります
 
 ## 作者
 

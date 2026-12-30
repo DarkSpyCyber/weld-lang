@@ -1,6 +1,6 @@
 <p align="center">
-  <img src="assets/logo.webp" width="160" alt="Weld logo">
-  <img src="assets/bee.webp" width="160" alt="Weld bee mascot">
+  <img src="assets/logo.svg" width="160" alt="Weld logo">
+  <img src="assets/bee.svg" width="160" alt="Weld bee mascot">
 </p>
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)
@@ -37,7 +37,6 @@ what you write is what runs.
 
 - [Manual](docs/MANUAL.md)
 - [Standard library reference](docs/stdlib.html)
-- Reference extensions in [`ext/`](ext/)
 
 ## Author
 

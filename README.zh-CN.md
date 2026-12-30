@@ -1,6 +1,6 @@
 <p align="center">
-  <img src="assets/logo.webp" width="160" alt="Weld logo">
-  <img src="assets/bee.webp" width="160" alt="Weld bee mascot">
+  <img src="assets/logo.svg" width="160" alt="Weld logo">
+  <img src="assets/bee.svg" width="160" alt="Weld bee mascot">
 </p>
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)
@@ -35,7 +35,6 @@ Weld 是 2008 年写成的脚本语言，C 式语法，至今仍在生产环境�
 
 - [Manual](docs/MANUAL.md)
 - [标准库参考](docs/stdlib.html)
-- 参考扩展见 [`ext/`](ext/)
 
 ## 作者
 
