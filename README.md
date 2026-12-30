@@ -1,0 +1,44 @@
+<p align="center">
+  <img src="assets/logo.webp" width="160" alt="Weld logo">
+  <img src="assets/bee.webp" width="160" alt="Weld bee mascot">
+</p>
+
+[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)
+
+# Weld
+
+**Clear. Simple. Free.**
+
+Weld is a small scripting language with C-like syntax, written in
+2008 and used in production ever since. A dynamic variable is a
+tagged value, a table is a struct-like collection of slots, and
+programs read step by step the way they execute. No sugar, no magic:
+what you write is what runs.
+
+## Quick start
+
+    ./bin/wld hello.wld
+
+    print("hello, weld")
+    var a = 1 + 2 * 3
+    print(a)
+
+## Highlights
+
+- C-like syntax, dynamic types, tables as structs and classes
+- Native extensions in C/C++ through a small stable API
+- Built-in net and thread extensions; HTTP, JSON, files in stdlib
+- Tools written in Weld itself: `jet` (downloader), `mkfile`
+  (extension scaffolder), `mld` (package tool)
+- Portable: unpack and run, no installer, no dependencies
+- Linux (glibc 2.17+, musl static) and Windows builds
+
+## Documentation
+
+- [Manual](docs/MANUAL.md)
+- [Standard library reference](docs/stdlib.html)
+- Reference extensions in [`ext/`](ext/)
+
+## Author
+
+DarkSpy

@@ -1,0 +1,44 @@
+<p align="center">
+  <img src="assets/logo.webp" width="160" alt="Weld logo">
+  <img src="assets/bee.webp" width="160" alt="Weld bee mascot">
+</p>
+
+[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)
+
+# Weld
+
+**明快、シンプル、自由。**
+
+Weld は 2008 年に書かれたスクリプト言語で、C 風の構文を持ち、
+現在も実務で使われています。動的変数は型付きの値、tbl は
+struct のようなスロットの集合で、プログラムは書いた順に
+一歩ずつ実行されます。糖衣構文も魔法もありません。
+書いたものが、そのまま動きます。
+
+## クイックスタート
+
+    ./bin/wld hello.wld
+
+    print("hello, weld")
+    var a = 1 + 2 * 3
+    print(a)
+
+## 特徴
+
+- C 風構文、動的型付け、tbl が struct と class を兼ねる
+- 小さく安定した API で C/C++ ネイティブ拡張
+- net・thread 拡張を内蔵、stdlib に HTTP・JSON・ファイル
+- ツール自体も Weld 製：jet（ダウンローダ）、mkfile
+  （拡張スキャフォルダ）、mld（パッケージツール）
+- ポータブル：展開してすぐ実行、インストーラも依存もなし
+- Linux（glibc 2.17+、musl 静的）と Windows 版
+
+## ドキュメント
+
+- [Manual](docs/MANUAL.md)
+- [標準ライブラリリファレンス](docs/stdlib.html)
+- 参考拡張は [`ext/`](ext/) にあります
+
+## 作者
+
+DarkSpy
