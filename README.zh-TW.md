@@ -29,7 +29,7 @@ Weld 是 2008 年寫成的腳本語言，C 式語法，至今仍在生產環境�
 ## 文件
 
 - [Manual](docs/MANUAL.md)
-- [標準函式庫參考](docs/stdlib.html)
+- [標準函式庫參考](docs/stdlib.md)（[三語互動版 HTML](docs/stdlib.html)）
 
 ## 作者
 

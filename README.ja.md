@@ -31,7 +31,7 @@ struct のようなスロットの集合で、プログラムは書いた順に
 ## ドキュメント
 
 - [Manual](docs/MANUAL.md)
-- [標準ライブラリリファレンス](docs/stdlib.html)
+- [標準ライブラリリファレンス](docs/stdlib.md)（[三言語インタラクティブ HTML](docs/stdlib.html)）
 
 ## 作者
 

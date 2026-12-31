@@ -31,7 +31,7 @@ what you write is what runs.
 ## Documentation
 
 - [Manual](docs/MANUAL.md)
-- [Standard library reference](docs/stdlib.html)
+- [Standard library reference](docs/stdlib.md) ([interactive HTML](docs/stdlib.html))
 
 ## Author
 
