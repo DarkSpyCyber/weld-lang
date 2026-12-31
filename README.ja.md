@@ -54,6 +54,9 @@ struct のようなスロットの集合で、プログラムは書いた順に
     print(c())  <!! 1 !!>
     print(c())  <!! 2 !!>
 
+
+ダウンロード：[1.0 Candidate 2 release](https://github.com/DarkSpyCyber/weld-lang/releases/tag/1.0-rc-2-stable)（win64 / win32 / linux64 / linux32 / arm64 / arm32）。
+
 ## ドキュメント
 
 - [Manual](docs/MANUAL.md)

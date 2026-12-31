@@ -49,6 +49,9 @@ Weld 是 2008 年写成的脚本语言，C 式语法，至今仍在生产环境�
     print(c())  <!! 1 !!>
     print(c())  <!! 2 !!>
 
+
+下载：[1.0 Candidate 2 release](https://github.com/DarkSpyCyber/weld-lang/releases/tag/1.0-rc-2-stable)，含 win64 / win32 / linux64 / linux32 / arm64 / arm32 六个包。
+
 ## 文档
 
 - [Manual](docs/MANUAL.md)
