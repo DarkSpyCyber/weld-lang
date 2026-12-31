@@ -3,11 +3,9 @@
   <img src="assets/bee.svg" width="160" alt="Weld bee mascot">
 </p>
 
-[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)
+<p align="center">[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)</p>
 
-# Weld
-
-**Clear. Simple. Free.**
+<p align="center"><strong>Clear. Simple. Free.</strong></p>
 
 Weld is a small scripting language with C-like syntax, written in
 2008 and used in production ever since. A dynamic variable is a

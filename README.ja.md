@@ -3,11 +3,9 @@
   <img src="assets/bee.svg" width="160" alt="Weld bee mascot">
 </p>
 
-[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)
+<p align="center">[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)</p>
 
-# Weld
-
-**明快、シンプル、自由。**
+<p align="center"><strong>明快、シンプル、自由。</strong></p>
 
 Weld は 2008 年に書かれたスクリプト言語で、C 風の構文を持ち、
 現在も実務で使われています。動的変数は型付きの値、tbl は

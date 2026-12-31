@@ -3,11 +3,9 @@
   <img src="assets/bee.svg" width="160" alt="Weld bee mascot">
 </p>
 
-[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)
+<p align="center">[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)</p>
 
-# Weld
-
-**清晰、簡單、自由。**
+<p align="center"><strong>清晰、簡單、自由。</strong></p>
 
 Weld 是 2008 年寫成的腳本語言，C 式語法，至今仍在生產環境使用。
 動態變數是帶型別的值，tbl 是 struct 式的槽位集合，程式一步一步
