@@ -31,6 +31,7 @@ what you write is what runs.
 ## Documentation
 
 - [Manual](docs/MANUAL.md)
+- [Language basics](docs/LANGUAGE.md) and [known issues](docs/KNOWN_ISSUES.md)
 - [Standard library reference](docs/stdlib.md) ([interactive HTML](docs/stdlib.html))
 
 ## Author

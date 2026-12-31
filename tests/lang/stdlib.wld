@@ -1,0 +1,12 @@
+import "stdlib/stdlib.wi"
+import "stdlib/string.wi"
+print(Trim("  a "), Upper("ab"), Lower("AB"))
+tbl s
+s = Split("a,b,c", ",")
+print(PairLength(s), s[0])
+print(Replace("aaa", "a", "b"), StrFind("hello", "ll"), SubStr("hello", 1, 3))
+print("a" + CH_LF + "b")
+var key = "name"
+tbl t = {}
+t[RealValue(key)] = 1
+print(t["name"])

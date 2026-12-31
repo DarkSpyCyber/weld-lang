@@ -1,0 +1,115 @@
+<!! list.wi - Python-like helpers for tables used as lists
+    (integer keys 0..n-1). Import stdlib/stdlib.wi first.
+    Tables are copied on assignment, so functions that change a
+    list return it: xs = ListAppend(xs, 4) !!>
+
+func ListAppend(xs, value)
+{
+    var n = PairLength(xs)
+    xs[RealValue(n)] = value
+    return xs
+}
+
+func ListRange(start, stop)
+{
+    tbl r = {}
+    var i = start
+    loop(i < stop)
+    {
+        r = ListAppend(r, RealValue(i))
+        i = i + 1
+    }
+    return r
+}
+
+func ListSum(xs)
+{
+    var total = 0
+    var i = 0
+    loop(i < PairLength(xs))
+    {
+        total = total + xs[RealValue(i)]
+        i = i + 1
+    }
+    return total
+}
+
+func ListJoin(xs, sep)
+{
+    var out = ""
+    var i = 0
+    loop(i < PairLength(xs))
+    {
+        if(i > 0) { out = out + sep }
+        out = out + xs[RealValue(i)]
+        i = i + 1
+    }
+    return out
+}
+
+func ListReverse(xs)
+{
+    tbl r = {}
+    var i = PairLength(xs) - 1
+    loop(i >= 0)
+    {
+        r = ListAppend(r, RealValue(xs[RealValue(i)]))
+        i = i - 1
+    }
+    return r
+}
+
+!! insertion sort, ascending; meant for small lists
+func ListSort(xs)
+{
+    var i = 1
+    var item = 0
+    var left = 0
+    var j = 0
+    var moving = 0
+    loop(i < PairLength(xs))
+    {
+        item = RealValue(xs[RealValue(i)])
+        j = i - 1
+        moving = 1
+        loop(moving == 1 and j >= 0)
+        {
+            left = RealValue(xs[RealValue(j)])
+            if(left > item)
+            {
+                xs[RealValue(j + 1)] = left
+                j = j - 1
+            }
+            else { moving = 0 }
+        }
+        xs[RealValue(j + 1)] = item
+        i = i + 1
+    }
+    return xs
+}
+
+!! first position of value, or -1
+func ListIndexOf(xs, value)
+{
+    var i = 0
+    loop(i < PairLength(xs))
+    {
+        if(xs[RealValue(i)] == value) { return RealValue(i) }
+        i = i + 1
+    }
+    return -1
+}
+
+!! items start..stop-1; out-of-range bounds are clipped
+func ListSlice(xs, start, stop)
+{
+    tbl r = {}
+    var i = start
+    if(i < 0) { i = 0 }
+    loop(i < stop and i < PairLength(xs))
+    {
+        r = ListAppend(r, RealValue(xs[RealValue(i)]))
+        i = i + 1
+    }
+    return r
+}

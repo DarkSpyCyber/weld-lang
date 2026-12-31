@@ -48,9 +48,11 @@ Conditionals and loops:
         i = i + 1
     }
 
-Tables hold named slots, including functions. A table can act as a
-class: `init` is the constructor, `end` the destructor, state lives
-in slots.
+Comments are `!!` to end of line, or `<!! ... !!>` for blocks.
+
+Tables hold named slots, including functions. Weld has no class syntax;
+objects are built from tables. Note that assigning or passing a table
+copies it. See [LANGUAGE.md](LANGUAGE.md) for details.
 
     tbl point = {}
     point["x"] = 10

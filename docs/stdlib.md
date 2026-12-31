@@ -1025,12 +1025,12 @@ func FileWrite(filename, str)
 
 （本声明前无文档注释）
 
-### {{GBK:B6C1C8A1CEC4BCFE}}
+### 读取文件
 
 `函数` · file.wi:35
 
 ```weld
-func {{GBK:B6C1C8A1CEC4BCFE}}({{GBK:CEC4BCFEC3FB}})
+func 读取文件(文件名)
 ```
 
 for chinese character user
@@ -1038,17 +1038,17 @@ for chinese character user
 <details><summary>源码</summary>
 
 ```weld
-func {{GBK:B6C1C8A1CEC4BCFE}}({{GBK:CEC4BCFEC3FB}}) !! for chinese character user
+func 读取文件(文件名) !! for chinese character user
 ```
 
 </details>
 
-### д{{GBK:C8EBCEC4BCFE}}
+### 写入文件
 
 `函数` · file.wi:40
 
 ```weld
-func д{{GBK:C8EBCEC4BCFE}}({{GBK:CEC4BCFEC3FB}}, {{GBK:CEC4BCFEC4DAC8DD}})
+func 写入文件(文件名, 文件内容)
 ```
 
 供中文字符用户使用
@@ -1068,7 +1068,7 @@ for chinese character user
 <details><summary>源码</summary>
 
 ```weld
-func д{{GBK:C8EBCEC4BCFE}}({{GBK:CEC4BCFEC3FB}}, {{GBK:CEC4BCFEC4DAC8DD}}) !! for chinese character user
+func 写入文件(文件名, 文件内容) !! for chinese character user
 ```
 
 </details>

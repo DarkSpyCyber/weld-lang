@@ -1,0 +1,27 @@
+import "stdlib/stdlib.wi"
+import "_list.wi"
+tbl xs = {3, 1, 2}
+xs = ListAppend(xs, 0)
+print(ListJoin(xs, ","))
+print(ListSum(xs))
+xs = ListReverse(xs)
+print(ListJoin(xs, ","))
+xs = ListSort(xs)
+print(ListJoin(xs, ","))
+tbl r
+r = ListRange(0, 5)
+print(ListJoin(r, ","), ListSum(r))
+tbl e = {}
+print(ListSum(e), PairLength(ListSort(e)))
+print(ListIndexOf(r, 3), ListIndexOf(r, 9))
+tbl part
+part = ListSlice(r, 1, 99)
+print(ListJoin(part, ","))
+var v = 7
+tbl one = {}
+one = ListAppend(one, v)
+v = 8
+print(ListJoin(one, ","))
+tbl words = {"pear", "apple", "fig"}
+words = ListSort(words)
+print(ListJoin(words, " "))
