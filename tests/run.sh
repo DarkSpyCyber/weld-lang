@@ -10,8 +10,9 @@ for src in "$here"/lang/*.wld; do
     exp="$here/lang/$name.out"
     # stdlib imports are relative to the release root
     cp "$src" "$root/_test_$name.wld"
+    cp "$here/../stdlib/list.wi" "$root/_list.wi"
     out=$(cd "$root" && timeout 10 ./bin/wld "_test_$name.wld" 2>&1)
-    rm -f "$root/_test_$name.wld"
+    rm -f "$root/_test_$name.wld" "$root/_list.wi"
     if [ "$2" = "--update" ]; then
         printf '%s\n' "$out" > "$exp"
     elif [ "$out" = "$(cat "$exp")" ]; then

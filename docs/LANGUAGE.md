@@ -15,6 +15,9 @@ linux64 release. Runnable examples live in [`tests/lang`](../tests/lang).
 
 Separate statements with newlines or spaces. Do not use `;`.
 
+Declare variables before a loop. A `var` or `tbl` line that runs a
+second time in the same scope is a redefinition error.
+
 ## Operators
 
 - Arithmetic: `+ - * / %` (`7 / 2` is `3.5`)
@@ -55,3 +58,10 @@ the variable itself rather than its value.
 
 Weld has no class syntax. See `example/demo/life.wi` in the release for
 the table-based object pattern.
+
+## List helpers
+
+Copy `stdlib/list.wi` into the release's `stdlib/` directory, then
+`import "stdlib/list.wi"` after `stdlib.wi`: `ListAppend`, `ListRange`,
+`ListSum`, `ListJoin`, `ListReverse`, `ListSort`. They suit small lists,
+because inserting many keys into one table is slow in this engine.

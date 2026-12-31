@@ -1,0 +1,15 @@
+import "stdlib/stdlib.wi"
+import "_list.wi"
+tbl xs = {3, 1, 2}
+xs = ListAppend(xs, 0)
+print(ListJoin(xs, ","))
+print(ListSum(xs))
+xs = ListReverse(xs)
+print(ListJoin(xs, ","))
+xs = ListSort(xs)
+print(ListJoin(xs, ","))
+tbl r
+r = ListRange(0, 5)
+print(ListJoin(r, ","), ListSum(r))
+tbl e = {}
+print(ListSum(e), PairLength(ListSort(e)))
