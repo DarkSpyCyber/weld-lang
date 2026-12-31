@@ -87,3 +87,29 @@ func ListSort(xs)
     }
     return xs
 }
+
+!! first position of value, or -1
+func ListIndexOf(xs, value)
+{
+    var i = 0
+    loop(i < PairLength(xs))
+    {
+        if(xs[RealValue(i)] == value) { return RealValue(i) }
+        i = i + 1
+    }
+    return -1
+}
+
+!! items start..stop-1; out-of-range bounds are clipped
+func ListSlice(xs, start, stop)
+{
+    tbl r = {}
+    var i = start
+    if(i < 0) { i = 0 }
+    loop(i < stop and i < PairLength(xs))
+    {
+        r = ListAppend(r, RealValue(xs[RealValue(i)]))
+        i = i + 1
+    }
+    return r
+}

@@ -10,3 +10,11 @@ here rather than fixed.
 | Table literal as a direct argument | `func f(t){print(t[0])} f({1,2,3})` | "function params error" |
 
 The first one matters most: shell scripts and CI cannot detect failure.
+
+## Workaround for the exit status
+
+    tools/wld-check.sh ./bin/wld script.wld
+
+It exits non-zero when the output contains an interpreter error message.
+It is a heuristic, not a replacement for fixing the engine. Test it with
+`tests/wld-check.sh <weld-root>`.

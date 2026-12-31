@@ -63,5 +63,5 @@ the table-based object pattern.
 
 Copy `stdlib/list.wi` into the release's `stdlib/` directory, then
 `import "stdlib/list.wi"` after `stdlib.wi`: `ListAppend`, `ListRange`,
-`ListSum`, `ListJoin`, `ListReverse`, `ListSort`. They suit small lists,
+`ListSum`, `ListJoin`, `ListReverse`, `ListSort`, `ListIndexOf`, `ListSlice`. They suit small lists,
 because inserting many keys into one table is slow in this engine.
