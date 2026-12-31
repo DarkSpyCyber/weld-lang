@@ -1,7 +1,4 @@
-<p align="center">
-  <img src="assets/logo.svg" width="160" alt="Weld logo">
-  <img src="assets/bee.svg" width="160" alt="Weld bee mascot">
-</p>
+<h1 align="center"><img src="assets/logo.svg" width="80" align="middle" alt="Weld logo"> Weld <img src="assets/bee.svg" width="80" align="middle" alt="Weld bee mascot"></h1>
 
 <p align="center">[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)</p>
 
