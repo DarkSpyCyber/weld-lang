@@ -28,6 +28,32 @@ struct のようなスロットの集合で、プログラムは書いた順に
 - ポータブル：展開してすぐ実行、インストーラも依存もなし
 - Linux（glibc 2.17+、musl 静的）と Windows 版
 
+## Candidate 2
+
+- **クロージャ**：`closure func name(...) { ... }`、`func`
+  キーワードは必須。クロージャは定義時点で外側の変数を
+  **コピーで捕捉**し、所有権がクロージャへ移る。外側の変数は
+  変わらず、兄弟クロージャは捕捉環境を共有する。closure 内の
+  ネストは `closure func` が必須で、素の `func` はエラー。
+  素の func ネストの挙動は従来どおり。
+- **`-double` 数値**：既定は float32 精度（従来の挙動）。
+  `-double` 付きで実行（またはスクリプト先頭の
+  `WELD_CMD_LINE=-double`）すると double 全精度になり、
+  `16777216 + 1` は `16777217` になる。
+- **明確なエラー**：`if`/`elseif`/`else`/`loop` の波括弧不足や
+  `var t = {...}` などの構文エラーは、行番号付きで報告され
+  非ゼロ終了する。黙って終了することはない。
+
+    func make_counter()
+    {
+        var n = 0
+        closure func inc() { n = n + 1 return n }
+        return inc
+    }
+    var c = make_counter()
+    print(c())  <!! 1 !!>
+    print(c())  <!! 2 !!>
+
 ## ドキュメント
 
 - [Manual](docs/MANUAL.md)

@@ -26,6 +26,29 @@ Weld 是 2008 年写成的脚本语言，C 式语法，至今仍在生产环境�
 - 便携：解压即跑，无安装器，无依赖
 - Linux（glibc 2.17+、musl 静态）与 Windows 版
 
+## Candidate 2
+
+- **闭包**：`closure func name(...) { ... }`，`func` 关键字不能少。
+  闭包在定义处**按拷贝捕获**外层变量，所有权转移进闭包，外层
+  变量不变；兄弟闭包共享同一份捕获环境。closure 内嵌套必须写
+  `closure func`，写纯 `func` 报错；纯 func 嵌套行为不变。
+- **`-double` 数字**：默认保持 float32 精度（老行为）。加 `-double`
+  运行（或脚本头 `WELD_CMD_LINE=-double`）开启 double 全精度，
+  如 `16777216 + 1` 得 `16777217`。
+- **明确报错**：`if`/`elseif`/`else`/`loop` 缺花括号、
+  `var t = {...}` 表字面量等语法错误现在报行号、非零退出，
+  不再静默退出。
+
+    func make_counter()
+    {
+        var n = 0
+        closure func inc() { n = n + 1 return n }
+        return inc
+    }
+    var c = make_counter()
+    print(c())  <!! 1 !!>
+    print(c())  <!! 2 !!>
+
 ## 文档
 
 - [Manual](docs/MANUAL.md)

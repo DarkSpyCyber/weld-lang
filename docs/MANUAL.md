@@ -56,13 +56,67 @@ in slots.
     point["x"] = 10
     point["y"] = 20
 
+## Candidate 2
+
+### Closures
+
+    func make_counter()
+    {
+        var n = 0
+        closure func inc() { n = n + 1 return n }
+        return inc
+    }
+    var c1 = make_counter()
+    var c2 = make_counter()
+    print(c1())  <!! 1 !!>
+    print(c1())  <!! 2 !!>
+    print(c2())  <!! 1, a separate copy !!>
+
+Syntax is `closure func name(...) { ... }`; the `func` keyword is
+required (`closure name` is an error). A closure captures the
+enclosing variables visible at its definition point **by copy**:
+the values move into the closure's own environment, ownership
+transfers, and outer variables are unchanged by anything the
+closure does — and later outer changes are not seen inside.
+Sibling closures defined in the same activation share one captured
+environment (an `inc`/`dec` pair sees the same `n`); each call of
+the enclosing function, and each loop iteration, takes a fresh
+snapshot. Globals are not captured: a closure reads and writes
+live globals like a plain func.
+
+Inside a closure, nested functions must also be written
+`closure func`; a plain `func` at any depth inside a closure is a
+compile error. Pure plain-func nesting is unchanged. (A later
+version may make plain `func` a closure by default; for now the
+`closure` keyword is required.) See `example/closure_demo.wld`
+and `example/closure_test.wld` in the package.
+
+### `-double` numbers
+
+Numbers keep float32 precision by default — the old behavior,
+unchanged for existing scripts (`16777216 + 1` is `16777216`).
+Run with `-double`, or put `WELD_CMD_LINE=-double` in the script
+header, for full double precision (`16777216 + 1` is `16777217`,
+byte counts and large integer keys stay exact). Old native
+extensions keep working through the original float API; new
+extensions can use the double API (`wld_pushdnumber` /
+`wld_todnumber`).
+
+### Clear syntax errors
+
+Missing braces after `if`/`elseif`/`else`/`loop`/`func`,
+`var t = {...}` (declare tables with `tbl t = {...}`), a bare
+table literal in an expression, and truncated input now report a
+clear error with the line number and exit nonzero. Nothing exits
+silently, and syntax/runtime errors no longer exit with status 0.
+
 Import the standard library at the top of a script:
 
     import "stdlib/stdlib.wi"
     import "stdlib/string.wi"
 
-See [stdlib.html](stdlib.html) for the full standard library
-reference.
+See [stdlib.md](stdlib.md) for the full standard library
+reference (interactive trilingual version: [stdlib.html](stdlib.html)).
 
 ## Tools in this package
 

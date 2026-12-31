@@ -28,6 +28,32 @@ what you write is what runs.
 - Portable: unpack and run, no installer, no dependencies
 - Linux (glibc 2.17+, musl static) and Windows builds
 
+## Candidate 2
+
+- **Closures**: `closure func name(...) { ... }` — the `func` keyword is
+  required. A closure captures enclosing variables **by copy** at its
+  definition point; ownership moves into the closure, outer variables
+  stay unchanged, and sibling closures share one captured environment.
+  Inside a closure, nested functions must also be `closure func`;
+  a plain `func` there is a compile error. Plain-func nesting is unchanged.
+- **`-double` numbers**: numbers keep float32 precision by default
+  (old behavior). Run with `-double` (or a `WELD_CMD_LINE=-double`
+  script header) for full double precision, e.g. `16777216 + 1`
+  gives `16777217`.
+- **Clear errors**: missing braces after `if`/`elseif`/`else`/`loop`,
+  `var t = {...}` table literals, and other syntax errors now report
+  the line and exit nonzero instead of failing silently.
+
+    func make_counter()
+    {
+        var n = 0
+        closure func inc() { n = n + 1 return n }
+        return inc
+    }
+    var c = make_counter()
+    print(c())  <!! 1 !!>
+    print(c())  <!! 2 !!>
+
 ## Documentation
 
 - [Manual](docs/MANUAL.md)
