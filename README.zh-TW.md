@@ -26,7 +26,7 @@ Weld 是 2008 年寫成的腳本語言，C 式語法，至今仍在生產環境�
 - 便攜：解壓即跑，無安裝器，無相依
 - Linux（glibc 2.17+、musl 靜態）與 Windows 版
 
-## Candidate 2
+## 1.0 Candidate 2
 
 - **閉包**：`closure func name(...) { ... }`，`func` 關鍵字不能少。
   閉包在定義處**按拷貝捕獲**外層變數，所有權轉移進閉包，外層

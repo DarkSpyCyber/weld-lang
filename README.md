@@ -28,7 +28,7 @@ what you write is what runs.
 - Portable: unpack and run, no installer, no dependencies
 - Linux (glibc 2.17+, musl static) and Windows builds
 
-## Candidate 2
+## 1.0 Candidate 2
 
 - **Closures**: `closure func name(...) { ... }` — the `func` keyword is
   required. A closure captures enclosing variables **by copy** at its

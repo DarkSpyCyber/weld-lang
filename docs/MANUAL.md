@@ -56,7 +56,7 @@ in slots.
     point["x"] = 10
     point["y"] = 20
 
-## Candidate 2
+## 1.0 Candidate 2
 
 ### Closures
 

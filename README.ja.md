@@ -28,7 +28,7 @@ struct のようなスロットの集合で、プログラムは書いた順に
 - ポータブル：展開してすぐ実行、インストーラも依存もなし
 - Linux（glibc 2.17+、musl 静的）と Windows 版
 
-## Candidate 2
+## 1.0 Candidate 2
 
 - **クロージャ**：`closure func name(...) { ... }`、`func`
   キーワードは必須。クロージャは定義時点で外側の変数を

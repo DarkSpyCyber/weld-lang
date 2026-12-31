@@ -2,7 +2,7 @@
 
 > 目录: stdlib | 文件: 25 | 符号: 359 | 生成: 2026-12-30
 >
-> **Candidate 2**：标准库 API 不变（359 符号）。运行时新增闭包
+> **1.0 Candidate 2**：标准库 API 不变（359 符号）。运行时新增闭包
 > `closure func name(...) { ... }`（按拷贝捕获、外层不变、兄弟共享，
 > closure 内嵌套必须 `closure func`）；数字默认 float32 精度，
 > `-double` 开启 double 全精度；语法错误报行号并非零退出，
